@@ -1,0 +1,11 @@
+{
+  "monitor_folder": "",
+  "database_path": "data/mini_hids.db",
+  "baseline_path": "data/baseline.json",
+  "poll_interval_seconds": 3,
+  "process_interval_seconds": 5,
+  "cpu_alert_thresholds": {"low": 10, "medium": 25, "high": 50},
+  "max_file_size_mb": 25,
+  "ignored_directories": [".git", "__pycache__", ".venv", "venv"]
+}
+
